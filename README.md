@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋 I'm Prajwal
 
-<!--
-**prajwal9892/prajwal9892** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android Developer | Java Programmer
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- Android Studio
+- UI Design
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Volume Control App
+Android app to control volume when physical buttons are damaged.
+
+Features:
+- Floating volume control
+- Simple UI
+- Lightweight
+
+Download APK:
+https://github.com/prajwal9892/Volumecontrol/raw/master/app-debug.apk
+
+## Tools I Use
+- Android Studio
+- Git
+- GitHub
